@@ -1,0 +1,66 @@
+{
+    "chain_id_cosmos": "kripton-1",
+    "chain_name": "KRIPTON",
+    "chain_image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/kripton/resource/chain_kripton.png",
+    "staking_asset_denom": "ukpt",
+    "staking_asset_symbol": "KPT",
+    "staking_asset_image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/kripton/asset/kpt.png",
+    "bech_account_prefix": "kripton",
+    "bech_validator_prefix": "kriptonvaloper",
+    "origin_genesis_time": "2026-11-11T20:18:07.37442715Z",
+    "api_name": "kripton",
+    "is_support_mintscan": false,
+    "is_support_mobile_wallet": true,
+    "is_support_moblie_dapp": false,
+    "is_support_extension_wallet": true,
+    "chain_type": [
+        "cosmos"
+    ],
+    "account_type": [
+        {
+            "hd_path": "m/44'/118'/0'/0/X",
+            "pubkey_style": "secp256k1",
+            "pubkey_type": "/cosmos.crypto.secp256k1.PubKey"
+        }
+    ],
+    "cosmos_fee_info": {
+        "base": "0",
+        "rate": [
+            "1ukpt",
+            "1.5ukpt",
+            "2ukpt"
+        ],
+        "is_simulable": true,
+        "simulated_gas_multiply": 1.3,
+        "init_gas_limit": 300000,
+        "fee_threshold": ""
+    },
+    "grpc_endpoint": [
+        {
+            "provider": "KRIPTON",
+            "url": "api.kripton.live:443"
+        }
+    ],
+    "lcd_endpoint": [
+        {
+            "provider": "KRIPTON",
+            "url": "https://api.kripton.live"
+        }
+    ],
+    "explorer": {
+        "name": "KRIPTON Explorer",
+        "url": "https://kripton.live/explorer/",
+        "account": "https://kripton.live/explorer/#/account/${address}",
+        "tx": "https://kripton.live/explorer/#/tx/${hash}",
+        "proposal": ""
+    },
+    "about": {
+        "website": "https://kripton.live",
+        "docs": "",
+        "github": "https://github.com/Spielergamer-YT/kripton",
+        "twitter": "https://x.com/KriptonChain"
+    },
+    "description": {
+        "en": "KRIPTON is an independent Cosmos SDK Layer 1 blockchain with a fixed supply of 10,000,000 KPT and no inflation. Validators and delegators are rewarded from transaction fees only."
+    }
+}
