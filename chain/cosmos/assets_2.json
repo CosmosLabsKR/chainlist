@@ -1879,5 +1879,15 @@
                 "denom": "ushard"
             }
         }
+    },
+    {
+        "type": "native",
+        "denom": "factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom",
+        "name": "Hydro Staked ATOM",
+        "symbol": "hATOM",
+        "description": "Hydro's liquid staked ATOM.",
+        "decimals": 6,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/cosmos/asset/hatom.png",
+        "coinGeckoId": ""
     }
 ]
