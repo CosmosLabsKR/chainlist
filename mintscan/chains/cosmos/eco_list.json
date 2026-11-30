@@ -72,5 +72,19 @@
             "github": "https://github.com/informalsystems/hydro",
             "docs": "https://hydro.markets/docs"
         }
+    },
+    {
+        "name": "Stargaze",
+        "type": "NFT",
+        "description": "NFT marketplace, launchpad and name service on Cosmos Hub.",
+        "status": "open",
+        "thumbnail": "stargaze",
+        "link": "https://stargaze.zone",
+        "social": {
+            "webSite": "https://stargaze.zone",
+            "twitter": "https://x.com/StargazeZone",
+            "docs": "https://docs.stargaze.zone",
+            "github": "https://github.com/public-awesome"
+        }
     }
 ]
