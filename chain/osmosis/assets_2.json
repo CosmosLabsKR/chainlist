@@ -11483,5 +11483,28 @@
                 "denom": "ukpt"
             }
         }
+    },
+    {
+        "type": "ibc",
+        "denom": "ibc/33D4B53FA90D0CCC2E13EBB44BBAF0F174797713F47258BC1315936C4AA49591",
+        "name": "Hydro Staked ATOM",
+        "symbol": "hATOM",
+        "description": "Hydro's liquid staked ATOM.",
+        "decimals": 6,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/cosmos/asset/hatom.png",
+        "coinGeckoId": "",
+        "ibc_info": {
+            "path": "cosmos>osmosis",
+            "client": {
+                "channel": "channel-0",
+                "port": "transfer"
+            },
+            "counterparty": {
+                "channel": "channel-141",
+                "port": "transfer",
+                "chain": "cosmos",
+                "denom": "factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom"
+            }
+        }
     }
 ]
