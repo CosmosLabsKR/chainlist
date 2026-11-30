@@ -11460,5 +11460,28 @@
                 "denom": "ushard"
             }
         }
+    },
+    {
+        "type": "ibc",
+        "denom": "ibc/B2F710776B6275553AC5C26DF5730D0ABB9ADA55CF3461646BBBF09BC28CFE39",
+        "name": "KRIPTON",
+        "symbol": "KPT",
+        "description": "Native coin of the KRIPTON blockchain.",
+        "decimals": 8,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/kripton/asset/kpt.png",
+        "coinGeckoId": "",
+        "ibc_info": {
+            "path": "kripton>osmosis",
+            "client": {
+                "channel": "channel-111106",
+                "port": "transfer"
+            },
+            "counterparty": {
+                "channel": "channel-0",
+                "port": "transfer",
+                "chain": "kripton",
+                "denom": "ukpt"
+            }
+        }
     }
 ]

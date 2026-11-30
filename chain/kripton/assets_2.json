@@ -1,0 +1,12 @@
+[
+    {
+        "type": "native",
+        "denom": "ukpt",
+        "name": "KRIPTON",
+        "symbol": "KPT",
+        "description": "Native coin of the KRIPTON blockchain. Fixed total supply of 10,000,000 KPT, no inflation.",
+        "decimals": 8,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/kripton/asset/kpt.png",
+        "coinGeckoId": ""
+    }
+]
