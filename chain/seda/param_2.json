@@ -50,12 +50,12 @@
             "url": "https://rest.lavenderfive.com:443/seda/"
         }
     ],
-    "explorer": {
-        "name": "sedaexplorer",
-        "url": "https://explorer.seda.xyz/",
-        "account": "https://explorer.seda.xyz/account/${address}",
-        "tx": "https://explorer.seda.xyz/txs/${hash}",
-        "proposal": ""
+    "explorer" : {
+        "name": "Mintscan",
+        "url": "https://www.mintscan.io/seda/",
+        "account": "https://www.mintscan.io/seda/address/${address}",
+        "tx": "https://www.mintscan.io/seda/tx/${hash}",
+        "proposal": "https://www.mintscan.io/seda/proposals/${id}"
     },
     "about": {
         "website": "https://www.seda.xyz/",

@@ -51,11 +51,11 @@
         }
     ],
     "explorer" : {
-        "name": "Oraiscan",
-        "url": "https://scan.orai.io/",
-        "account": "https://scan.orai.io/account/${address}",
-        "tx": "https://scan.orai.io/txs/${hash}",
-        "proposal": "https://scan.orai.io/proposals/${id}"
+        "name": "Mintscan",
+        "url": "https://www.mintscan.io/oraichain/",
+        "account": "https://www.mintscan.io/oraichain/address/${address}",
+        "tx": "https://www.mintscan.io/oraichain/tx/${hash}",
+        "proposal": "https://www.mintscan.io/oraichain/proposals/${id}"
     },
     "about" : {
         "website" : "https://orai.io/",

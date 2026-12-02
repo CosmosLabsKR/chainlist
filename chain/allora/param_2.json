@@ -45,11 +45,11 @@
         }
     ],
     "explorer" : {
-        "name": "Allora",
-        "url": "https://explorer.allora.network/",
-        "account": "https://explorer.allora.network/profile//${address}",
-        "tx": "https://explorer.allora.network/explorer/transactions/${hash}",
-        "proposal": ""
+        "name": "Mintscan",
+        "url": "https://www.mintscan.io/allora/",
+        "account": "https://www.mintscan.io/allora/address/${address}",
+        "tx": "https://www.mintscan.io/allora/tx/${hash}",
+        "proposal": "https://www.mintscan.io/allora/proposals/${id}"
     },
     "about" : {
         "website" : "https://www.allora.network/",

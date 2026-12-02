@@ -52,11 +52,11 @@
         }
     ],
     "explorer" : {
-        "name": "Ping.pub",
-        "url": "https://ping.pub/nolus",
-        "account": "https://ping.pub/nolus/account/${address}",
-        "tx": "https://ping.pub/nolus/tx/${hash}",
-        "proposal": "https://ping.pub/nolus/gov/${id}"
+        "name": "Mintscan",
+        "url": "https://www.mintscan.io/nolus/",
+        "account": "https://www.mintscan.io/nolus/address/${address}",
+        "tx": "https://www.mintscan.io/nolus/tx/${hash}",
+        "proposal": "https://www.mintscan.io/nolus/proposals/${id}"
     },
     "about" : {
         "website" : "https://nolus.io/",

@@ -52,11 +52,11 @@
         }
     ],
     "explorer" : {
-        "name": "Moon-Runners",
-        "url": "https://moon-runners.net/finder/",
-        "account": "https://finder.terraclassic.community/${address}",
-        "tx": "https://finder.terraclassic.community/${hash}",
-        "proposal": "https://moon-runners.net/gov/proposal/${id}"
+        "name": "Mintscan",
+        "url": "https://www.mintscan.io/terra-classic/",
+        "account": "https://www.mintscan.io/terra-classic/address/${address}",
+        "tx": "https://www.mintscan.io/terra-classic/tx/${hash}",
+        "proposal": "https://www.mintscan.io/terra-classic/proposals/${id}"
     },
     "about" : {
         "website" : "https://www.terra-classic.money/",

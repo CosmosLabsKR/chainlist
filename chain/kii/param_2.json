@@ -66,11 +66,11 @@
         }
     ],
     "explorer" : {
-        "name": "KiiChain",
-        "url": "https://explorer.kiichain.io/",
-        "account": "https://explorer.kiichain.io/address/${address}",
-        "tx": "https://explorer.kiichain.io/tx/${hash}",
-        "proposal": "https://explorer.kiichain.io/governance/${id}"
+        "name": "Mintscan",
+        "url": "https://www.mintscan.io/kii/",
+        "account": "https://www.mintscan.io/kii/address/${address}",
+        "tx": "https://www.mintscan.io/kii/tx/${hash}",
+        "proposal": "https://www.mintscan.io/kii/proposals/${id}"
     },
     "about" : {
         "website" : "https://kiichain.io/",

@@ -47,11 +47,11 @@
         }
     ],
     "explorer" : {
-        "name": "Zigscan",
-        "url": "https://zigscan.org/",
-        "account": "https://zigscan.org/address/${address}",
-        "tx": "https://zigscan.org/tx/${hash}",
-        "proposal": "https://zigscan.org/proposals/${proposalId}"
+        "name": "Mintscan",
+        "url": "https://www.mintscan.io/zigchain/",
+        "account": "https://www.mintscan.io/zigchain/address/${address}",
+        "tx": "https://www.mintscan.io/zigchain/tx/${hash}",
+        "proposal": "https://www.mintscan.io/zigchain/proposals/${id}"
     },
     "about" : {
         "website" : "https://zig.finance/",

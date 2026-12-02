@@ -95,11 +95,11 @@
         }
     ],
     "explorer" : {
-        "name": "Pingpub",
-        "url": "https://ping.pub/haqq",
-        "account": "https://ping.pub/haqq/account/${address}",
-        "tx": "https://ping.pub/haqq/tx/${hash}",
-        "proposal": "https://ping.pub/haqq/gov/${id}"
+        "name": "Mintscan",
+        "url": "https://www.mintscan.io/haqq/",
+        "account": "https://www.mintscan.io/haqq/address/${address}",
+        "tx": "https://www.mintscan.io/haqq/tx/${hash}",
+        "proposal": "https://www.mintscan.io/haqq/proposals/${id}"
     },
     "about" : {
         "website" : "https://haqq.network/",
