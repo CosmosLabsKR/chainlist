@@ -21,20 +21,6 @@
     }
   },
   {
-    "name": "Stride",
-    "type": "DeFi",
-    "description": "Liquid staking for the Cosmos. Enables you to transfer, trade, and borrow against your tokens - without missing any staking rewards.",
-    "status": "open",
-    "thumbnail": "stride",
-    "link": "https://app.stride.zone/?chain=INJ",
-    "social": {
-      "webSite": "https://www.stride.zone/",
-      "twitter": "https://twitter.com/stride_zone",
-      "github": "https://github.com/Stride-Labs/stride",
-      "docs": "https://docs.stride.zone/"
-    }
-  },
-  {
     "name": "Bitoro Pro",
     "type": "DeFi",
     "description": "The ultimate hub for trading perps onchain. Optimized with the deepest liquidity in DeFi.",
