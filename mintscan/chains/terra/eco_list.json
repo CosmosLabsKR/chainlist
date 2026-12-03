@@ -152,20 +152,6 @@
     }
   },
   {
-    "name": "Luna Stride",
-    "type": "LSD",
-    "description": "Liquid staking Hub for the Cosmos. Mint/unstake stLUNA here.",
-    "status": "open",
-    "thumbnail" : "stride",
-    "link": "https://app.stride.zone/?chain=LUNA",
-    "social": {
-      "webSite": "https://www.stride.zone/",
-      "twitter": "https://twitter.com/stride_zone",
-      "github": "https://github.com/Stride-Labs/stride",
-      "docs": "https://docs.stride.zone/"
-    }
-  },
-  {
     "name": "Stargate Finance",
     "type": "Transport",
     "description": "LayerZero liquidity bridge for USDT transfers in and out of Cosmos via Kava.",
