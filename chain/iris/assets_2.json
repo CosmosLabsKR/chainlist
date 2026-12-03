@@ -45,11 +45,11 @@
         "ibc_info" : {
             "path": "osmosis>iris",
             "client" : {
-                "channel": "channel-3",
+                "channel": "channel-0",
                 "port": "transfer"
             },
             "counterparty": {
-                "channel": "channel-6",
+                "channel": "channel-111109",
                 "port": "transfer",
                 "chain": "osmosis",
                 "denom": "uosmo"
