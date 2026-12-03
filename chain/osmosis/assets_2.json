@@ -673,11 +673,11 @@
         "ibc_info": {
             "path": "iris>osmosis",
             "client": {
-                "channel": "channel-111109",
+                "channel": "channel-6",
                 "port": "transfer"
             },
             "counterparty": {
-                "channel": "channel-0",
+                "channel": "channel-3",
                 "port": "transfer",
                 "chain": "iris",
                 "denom": "uiris"
