@@ -35,7 +35,7 @@
     },
     {
         "type": "ibc",
-        "denom": "ibc/47BD209179859CDE4A2806763D7189B6E6FE13A17880FE2B42DE1E6C1E329E23",
+        "denom": "ibc/ED07A3391A112B175915CD8FAF43A2DA8E4790EDE12566649D0C2F97716B8518",
         "name" : "Osmosis",
         "symbol": "OSMO",
         "description": "Osmosis Staking Coin",
@@ -45,11 +45,11 @@
         "ibc_info" : {
             "path": "osmosis>iris",
             "client" : {
-                "channel": "channel-3",
+                "channel": "channel-0",
                 "port": "transfer"
             },
             "counterparty": {
-                "channel": "channel-6",
+                "channel": "channel-111109",
                 "port": "transfer",
                 "chain": "osmosis",
                 "denom": "uosmo"

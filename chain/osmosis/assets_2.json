@@ -662,7 +662,7 @@
     },
     {
         "type": "ibc",
-        "denom": "ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0",
+        "denom": "ibc/E56531F1D827F47AB2BE539DBF37A71715F856D964C1F4C385E3755D27A23E4D",
         "name": "IRISnet",
         "symbol": "IRIS",
         "description": "The IRIS token is the native governance token for the IrisNet chain.",
@@ -673,11 +673,11 @@
         "ibc_info": {
             "path": "iris>osmosis",
             "client": {
-                "channel": "channel-6",
+                "channel": "channel-111109",
                 "port": "transfer"
             },
             "counterparty": {
-                "channel": "channel-3",
+                "channel": "channel-0",
                 "port": "transfer",
                 "chain": "iris",
                 "denom": "uiris"
