@@ -1889,5 +1889,15 @@
         "decimals": 6,
         "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/cosmos/asset/hatom.png",
         "coinGeckoId": ""
+    },
+    {
+        "type": "native",
+        "denom": "factory/cosmos13mqp6tqu0pu4eeexshkx3k20hplf6z6z6pfkec3dqhdl73hg45mqmc79z0/liatom",
+        "name": "Liquid Staked ATOM",
+        "symbol": "liATOM",
+        "description": "Red Lion's liquid staked ATOM.",
+        "decimals": 6,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/cosmos/asset/liatom.png",
+        "coinGeckoId": ""
     }
 ]
