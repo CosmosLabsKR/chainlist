@@ -86,5 +86,45 @@
             "docs": "https://docs.stargaze.zone",
             "github": "https://github.com/public-awesome"
         }
+    },
+    {
+        "name": "DAO DAO",
+        "type": "DAO",
+        "description": "No-code platform for creating DAOs, voting on proposals, and managing treasuries on Cosmos Hub.",
+        "status": "open",
+        "thumbnail": "daodao",
+        "link": "https://daodao.zone/",
+        "social": {
+            "docs": "https://docs.daodao.zone/",
+            "twitter": "https://x.com/DA0_DA0",
+            "github": "https://github.com/DA0-DA0"
+        }
+    },
+    {
+        "name": "SOLVA",
+        "type": "Infrastructure",
+        "description": "PebbleDB node snapshots and GoLevelDB archive snapshots for Cosmos Hub node operators.",
+        "status": "open",
+        "thumbnail": "solva",
+        "link": "https://snapshots.solva.solutions/#/chain/cosmoshub",
+        "social": {
+            "webSite": "https://solva.solutions/",
+            "docs": "https://github.com/solva-solutions/solva-solutions/blob/main/chains/cosmoshub/service_Node_Snapshot_pebbledb.md",
+            "twitter": "https://x.com/crypto_crew",
+            "github": "https://github.com/solva-solutions"
+        }
+    },
+    {
+        "name": "BryanLabs",
+        "type": "Infrastructure",
+        "description": "PebbleDB and LevelDB snapshots for Cosmos Hub node operators.",
+        "status": "open",
+        "thumbnail": "bryanlabs",
+        "link": "https://bryanlabs.net/snapshots/chains/cosmoshub-4",
+        "social": {
+            "webSite": "https://bryanlabs.net/",
+            "docs": "https://bryanlabs.net/snapshots/api-docs",
+            "github": "https://github.com/bryanlabs"
+        }
     }
 ]
