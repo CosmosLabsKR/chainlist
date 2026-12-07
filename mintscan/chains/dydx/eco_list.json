@@ -7,7 +7,7 @@
     "thumbnail" : "dydx-trade",
     "link": "https://dydx.trade/",
     "social": {
-      "webSite": "https://dydx.exchange/",
+      "webSite": "https://www.dydx.xyz",
       "twitter": "https://twitter.com/dydx",
       "discord": "https://discord.com/invite/dydx",
       "youtube": "https://www.youtube.com/c/dYdXprotocol",
@@ -30,20 +30,6 @@
     }
   },
   {
-    "name": "pSTAKE Finance",
-    "type": "Liquid Staking",
-    "description": "pSTAKE is a Cosmos-focused liquid staking (LST issuance) protocol built on Persistence One. pSTAKE empowers users to earn staking rewards and participate in DeFi while maintaining liquidity with stkTokens.",
-    "status": "open",
-    "thumbnail" : "pstake-finance",
-    "link": "https://app.pstake.finance/cosmos/stake?token=DYDX&chain=Dydx",
-    "social": {
-      "webSite": "https://app.pstake.finance/",
-      "twitter": "https://twitter.com/pStakeFinance",
-      "docs": "https://docs.pstake.finance/stkATOM_Introduction/",
-      "medium": "https://blog.pstake.finance/"
-    }
-  },
-  {
     "name": "Coinhall",
     "type": "Dex",
     "description": "The Interchain Trading and Rewards Hub",
@@ -56,54 +42,15 @@
     }
   },
   {
-    "name": "Melaverde",
-    "type": "market-making",
-    "description": "Mela Verde is a proprietary trading firm specializing in market-making in the digital asset class.",
-    "status": "open",
-    "thumbnail" : "melaverde",
-    "link": "https://www.melaverde.io/",
-    "social": {
-      "webSite": "https://www.melaverde.io/"
-    }
-  },
-  {
     "name": "Ravendao",
     "type": "DAO",
     "description": "Liquidity across multiple blockchains, DeFi protocols (exchanges, bridges, RFQ systems) and centralized exchanges, to make fair and efficient markets across many different crypto assets.",
     "status": "open",
     "thumbnail" : "ravendao",
-    "link": "https://www.ravendao.net/",
+    "link": "https://raven-trading.com",
     "social": {
       "webSite": "https://www.ravendao.net/",
       "twitter": "https://twitter.com/defi_raven"
-    }
-  },
-  {
-    "name": "chaoslabs",
-    "type": "analytics",
-    "description": "Community Analytics",
-    "status": "open",
-    "thumbnail" : "chaoslabs",
-    "link": "https://community.chaoslabs.xyz/dydx-v4/",
-    "social": {
-      "webSite": "https://chaoslabs.xyz/",
-      "twitter": "https://twitter.com/chaos_labs",
-      "blog": "https://chaoslabs.xyz/blog",
-      "youtube": "https://www.youtube.com/channel/UCMgSOd_ZsVpDxbpuoIBYYSw",
-      "github": "https://github.com/ChaosLabsInc"
-    }
-  },
-  {
-    "name": "dYdX Trading Arena",
-    "type": "Trading Competition",
-    "description": "A competitive trading competition where traders can showcase their skills and compete for prizes.",
-    "status": "open",
-    "thumbnail" : "dydx-trading-arena",
-    "link": "https://dydxarena.com/",
-    "social": {
-      "webSite": "https://dydxarena.com/",
-      "twitter": "https://x.com/dydxarena",
-      "github": "https://github.com/openreachtech/dydx-trading-competition-frontend"
     }
   },
   {

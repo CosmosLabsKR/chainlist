@@ -5,7 +5,7 @@
         "description": "The Self-Custody Super App for Your Entire Blockchain Journey.",
         "status": "open",
         "thumbnail": "cruisecontrol",
-        "link": "https://app.cruise-control.xyz/dashboard",
+        "link": "https://ctrl.finance",
         "social": {
             "webSite": "https://www.cruise-control.xyz/",
             "twitter": "https://x.com/JoinCruiseCtrl",
@@ -22,18 +22,6 @@
         "social": {
             "webSite": "https://www.pulsara.io/",
             "twitter": "https://x.com/pulsara_io"
-        }
-    },
-    {
-        "name": "Sologenic",
-        "type": "Integrations",
-        "description": "The leading XRPL ecosystem bridging traditional finance and blockchain through RWA tokenization.",
-        "status": "open",
-        "thumbnail": "sologenic",
-        "link": "https://www.sologenic.com/",
-        "social": {
-            "webSite": "https://www.sologenic.com/",
-            "twitter": "https://x.com/realSologenic"
         }
     },
     {
@@ -70,18 +58,6 @@
         "social": {
             "webSite": "https://brale.xyz/",
             "twitter": "https://x.com/brale_xyz"
-        }
-    },
-    {
-        "name": "ISO Simulator",
-        "type": "Native dApps",
-        "description": "Coreum is the first blockchain to simplify compliance with global financial standards like ISO 20022, enabling institutions to validate cross-border payments and tap into a blockchain-based settlement layer with instant finality.",
-        "status": "open",
-        "thumbnail": "isosimulator",
-        "link": "https://iso20022.coreum.com/",
-        "social": {
-            "webSite": "https://iso20022.coreum.com/",
-            "twitter": "https://x.com/CoreumOfficial"
         }
     },
     {
@@ -123,32 +99,6 @@
             "twitter": "https://x.com/TriwebAPI",
             "telegram": "https://t.me/TriwebAPI",
             "docs": "https://sinqlarity.gitbook.io/sinqlarity-docs/introduction"
-        }
-    },
-    {
-        "name": "Coreum.fun",
-        "type": "Native dApps",
-        "description": "The Premier Betting Platform on Coreum.",
-        "status": "open",
-        "thumbnail": "coreumdotfun",
-        "link": "https://www.coreum.fun/",
-        "social": {
-            "webSite": "https://www.coreum.fun/",
-            "twitter": "https://x.com/Coreum_dot_fun",
-            "telegram": "https://t.me/coreum_labs"
-        }
-    },
-    {
-        "name": "Corecast",
-        "type": "Native dApps",
-        "description": "The first Cross-Chain Prediction Market supercharged with $USDN.",
-        "status": "open",
-        "thumbnail": "corecast",
-        "link": "https://www.corecast.fun/",
-        "social": {
-            "webSite": "https://www.corecast.fun/",
-            "twitter": "https://x.com/CorecastMarkets",
-            "telegram": "https://t.me/coreum_labs"
         }
     },
     {

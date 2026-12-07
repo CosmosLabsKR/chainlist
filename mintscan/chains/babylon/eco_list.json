@@ -13,17 +13,6 @@
         }
     },
     {
-        "name": "Escher",
-        "type": "Liquid staking",
-        "description": "Escher Finance is a decentralized platform for liquid staking across multiple chains. It integrates with protocols like Babylon to enable secure, cross-chain staking. Users earn rewards through the ePoints system by participating in the ecosystem.",
-        "status": "open",
-        "thumbnail" : "escher",
-        "link": "https://app.escher.finance/",
-        "social": {
-            "docs": "https://docs.escher.finance/"
-        }
-    },
-    {
         "name": "Cube by SatLayer",
         "type": "Liquid staking",
         "description": "Cube by SatLayer is the liquid staking platform for BABY on Babylon Genesis, part of the SatLayer restaking protocol.",

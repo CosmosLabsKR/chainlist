@@ -86,18 +86,6 @@
         }
     },
     {
-        "name": "Sudo Stake",
-        "type": "Defi",
-        "description": "On-chain property rights for everyone",
-        "status": "open",
-        "thumbnail" : "sudostake-cover",
-        "link": "https://sudostake.vercel.app",
-        "social": {
-            "webSite": "https://www.sudostake.com",
-            "twitter": "https://twitter.com/sudostake"
-        }
-    },
-    {
         "name": "Crypto.com",
         "type": "Exchange",
         "description": "The best place to buy, sell, and pay with crypto",
@@ -107,18 +95,6 @@
         "social": {
             "webSite": "https://crypto.com",
             "twitter": "https://twitter.com/cryptocom"
-        }
-    },
-    {
-        "name": "Evia",
-        "type": "Defi",
-        "description": "The Next Generation of Wealth Creation",
-        "status": "open",
-        "thumbnail" : "evia_cover",
-        "link": "https://app.evia.network",
-        "social": {
-            "webSite": "https://app.evia.network",
-            "twitter": "https://twitter.com/evianetwork"
         }
     },
     {
@@ -146,30 +122,6 @@
         }
     },
     {
-        "name": "TFM",
-        "type": "Defi",
-        "description": "The Pro-Trading Terminal of Cosmos. Proprietary IBC & DEX & NFT Aggregator",
-        "status": "open",
-        "thumbnail" : "tfm-cover",
-        "link": "https://tfm.com/ibc?chainFrom=cosmoshub-4&chainTo=archway-1&token0=uatom&token1=aarch",
-        "social": {
-            "webSite": "https://tfm.com/ibc?chainFrom=cosmoshub-4&chainTo=archway-1&token0=uatom&token1=aarch",
-            "twitter": "https://twitter.com/tfm_com"
-        }
-    },
-    {
-        "name": "Pipapo",
-        "type": "NFTs",
-        "description": "Join us on the ultimate NFT launchpad and earn $ARCH rewards with every collection",
-        "status": "open",
-        "thumbnail" : "pipapo-cover",
-        "link": "https://archway.pipapo.io",
-        "social": {
-            "webSite": "https://archway.pipapo.io",
-            "twitter": "https://twitter.com/pipapoio"
-        }
-    },
-    {
         "name": "Gelotto",
         "type": "Games",
         "description": "The first IBC multi venture business. Games. NFTs. Validators. More.",
@@ -191,30 +143,6 @@
         "social": {
             "webSite": "https://axelar.network",
             "twitter": "https://twitter.com/axelarcore"
-        }
-    },
-    {
-        "name": "Kado",
-        "type": "Bridges",
-        "description": "Kado is a fiat to crypto on/off ramp platform for easy onboarding to DeFi and direct to self custody",
-        "status": "open",
-        "thumbnail" : "kado-cover",
-        "link": "https://www.kado.money",
-        "social": {
-            "webSite": "https://www.kado.money",
-            "twitter": "https://twitter.com/kado_money"
-        }
-    },
-    {
-        "name": "Architects",
-        "type": "NFT",
-        "description": "Dynamic NFT project where users evolve through $CULT-powered rites and join the Order of the Architects to shape a new digital reality.",
-        "status": "open",
-        "thumbnail" : "architects",
-        "link": "https://www.architectsnft.io/",
-        "social": {
-            "webSite": "https://www.architectsnft.io/",
-            "twitter": "https://x.com/Architects_nft"
         }
     }
 ]
