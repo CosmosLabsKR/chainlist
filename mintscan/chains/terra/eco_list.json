@@ -38,7 +38,7 @@
     "link": "https://dex.dungeongames.io/terra2/swap?from=USDC.inj&to=LUNA",
     "social": {
       "webSite": "https://dex.dungeongames.io/terra2/stake",
-      "twitter": "https://x.com/cryptodungeonma",
+      "twitter": "https://x.com/cryptodungeonma"
     }
   },
   {
@@ -120,7 +120,7 @@
     "link": "https://chainsco.pe/terra2",
     "social": {
       "webSite": "https://chainsco.pe/",
-      "twitter": "https://x.com/chainscope_info",
+      "twitter": "https://x.com/chainscope_info"
     }
   },
   {
@@ -134,7 +134,8 @@
       "webSite": "https://cosmosrescue.com/",
       "twitter": "https://x.com/cosmosrescue",
       "docs": "https://docs.cosmosrescue.com/"
-    },
+    }
+  },
   {
     "name": "Kava to Terra",
     "type": "Transport",

@@ -1,0 +1,194 @@
+[
+    {
+        "cosmos_address": "iaa1fl48vsnmsdzcv85q5d2q4z5ajdha8yu3qef7mx",
+        "tag" : "Bonded Tokens Pool",
+        "description": "Module account that holds tokens staked to active validators",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa1tygms3xhhs3yv487phx3dw4a95jn7t7l5e40dj",
+        "tag" : "Not Bonded Tokens Pool",
+        "description": "Module account that holds unbonding tokens and tokens staked to inactive validators",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8jaydtw",
+        "tag" : "Distribution",
+        "description": "Module account that holds the community pool and unclaimed staking rewards",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa17xpfvakm2amg962yls6f84z3kell8c5l9mr3fv",
+        "tag" : "Fee Collector",
+        "description": "Module account that collects block rewards and transaction fees",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa10d07y265gmmuvt4z0w9aw880jnsr700j0qn55z",
+        "tag" : "Gov",
+        "description": "Module account that holds governance proposal deposits",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa1m3h30wlvsf8llruxtpukdvsy0km2kum8an8f93",
+        "tag" : "Mint",
+        "description": "Module account that mints new IRIS as block rewards (inflation)",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa1yl6hdjhmkf37639730gffanpzndzdpmhmakc4j",
+        "tag" : "Transfer",
+        "description": "IBC transfer module account that mints and burns IBC vouchers",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa1vlthgax23ca9syk7xgaz347xmf4nunefj2kxwp",
+        "tag" : "Interchain Accounts",
+        "description": "IBC Interchain Accounts module account",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa1vqu8rska6swzdmnhf90zuv0xmelej4lqcs99ke",
+        "tag" : "EVM",
+        "description": "EVM module account",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa183rfa8tvtp6ax7jr7dfaf7ywv870sykxxykejp",
+        "tag" : "Token",
+        "description": "Token module account that mints and burns tokens issued on IRIShub",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa1kwd9aalfltyw76wu5skre0l6g3qwhlkr2uufc9",
+        "tag" : "Coinswap",
+        "description": "Coinswap module account that holds liquidity for swaps",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa1er8hq8es45ga8m580h8dp4m54vk6j9vckm4t8j",
+        "tag" : "Farm",
+        "description": "Farm module account that holds rewards for liquidity farm pools",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa178jw99dmgyaqkmn5meevmcak27qte0gnjjr0a3",
+        "tag" : "Reward Collector",
+        "description": "Farm module account that collects rewards before they are paid to farmers",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa1rvj377r4dd87d3h7pvhkanhczrysjkvkm6zm0k",
+        "tag" : "Escrow Collector",
+        "description": "Escrow Collector module account",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa1a7xynj4ceft8kgdjr6kcq0s07y3ccya6mepzdm",
+        "tag" : "HTLC",
+        "description": "HTLC module account that locks tokens in hash time locked contracts",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa1c8t8npfed4xc29755wwwvw2x834q36828duh55",
+        "tag" : "Service Deposit",
+        "description": "Service module account that holds deposits from service providers",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa1wnrllnlwm67jvqs963x8dhvqz4kdaaswmawrqy",
+        "tag" : "Service Request",
+        "description": "Service module account that holds fees for pending service requests",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa19z289sgjc70pf74u5j4jntm6myyg4qw9st8f77",
+        "tag" : "Service Fee Collector",
+        "description": "Service module account that collects service fees",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa1xkv85ru6uacp9fg5d2vzjenxrd6um64y7dn62s",
+        "tag" : "NFT",
+        "description": "NFT module account",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa1hr93qzcjspaa32px0qqywlh9hf9a8plg66x89k",
+        "tag" : "NFT (Cosmos SDK)",
+        "description": "Cosmos SDK NFT module account",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa1gz2jrupv3v5m6nmkhqedu5a9d7my4jg05ayt8u",
+        "tag" : "MT",
+        "description": "MT module account for multi-token assets",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "iaa144duc4trkuyu8su9h0m0kja20h4nnr8evlsaxg",
+        "tag" : "Community Pool Recipient",
+        "description": "Video content and promotion address that received funds from the community pool by Prop 6",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "iaa1dxsgqufzx9qm47twf66yt4y25yejx85zjz3lye",
+        "tag" : "Community Pool Recipient",
+        "description": "Uptick & IRISnet contest address that received funds from the community pool by Prop 9, 10",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "iaa16404gjmu8wkskl8w9nemhzszxzs5lr07mtar3m",
+        "tag" : "Community Pool Recipient",
+        "description": "Liquidity pool incentives address that received funds from the community pool by Prop 12",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "iaa1wnx93s93dsptagqghuksfjmjscu3spknpy4ndy",
+        "tag" : "Community Pool Recipient",
+        "description": "Uptick address that received funds from the community pool by Prop 14, 17, 21 and 1 more",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "iaa1kuppkguz0llfhzy620az30ujwa5363awz54xgk",
+        "tag" : "Community Pool Recipient",
+        "description": "Liquidity pool incentives address that received funds from the community pool by Prop 15, 18, 22 and 3 more",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "iaa1mqztg4j3nfgzf93dfnge7semfqvxq7f4a9jvxq",
+        "tag" : "Community Pool Recipient",
+        "description": "StaFi address that received funds from the community pool by Prop 16",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "iaa1ja6zyyxztu2mucnlztpep058vkm5nv4xf2k92k",
+        "tag" : "Community Pool Recipient",
+        "description": "Game of NFTs hackathon address that received funds from the community pool by Prop 27",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "iaa1wu9v4whl5vxmuc70258qx4zczu6nyjlm9v8h35",
+        "tag" : "Community Pool Recipient",
+        "description": "ChainIDE address that received funds from the community pool by Prop 44, 55, 83",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "iaa18prnts34945g6ky9626fl2kcwn9qzvrjpmsn20",
+        "tag" : "Community Pool Recipient",
+        "description": "Demex address that received funds from the community pool by Prop 45",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "iaa1l09fwmkw62ycth87k3s4kk0ln8nh4k36k0ktgp",
+        "tag" : "Community Pool Recipient",
+        "description": "HashKey DID address that received funds from the community pool by Prop 59, 65",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "iaa1awtwr2ghzkzdnepm89nf3qx7df9wwucmnq240u",
+        "tag" : "Community Pool Recipient",
+        "description": "FindTruman address that received funds from the community pool by Prop 60, 74, 79 and 6 more",
+        "type": "WARNING"
+    }
+]
