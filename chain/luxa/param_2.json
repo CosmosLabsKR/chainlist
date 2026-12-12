@@ -35,11 +35,23 @@
             "url": "grpc-luxa.nodesafe-app.xyz:443"
         },
         {
+            "provider": "AlxVoy ⚡ ANODE.TEAM",
+            "url": "luxa.grpc.m.anode.team:443"
+        },
+        {
             "provider": "LUXA Core",
             "url": "grpc.luxaecosystem.xyz:443"
         }
     ],
     "lcd_endpoint": [
+        {
+            "provider": "LUXA Ecosystem",
+            "url": "https://api.luxaecosystem.xyz"
+        },
+        {
+            "provider": "ValidatorSG",
+            "url": "https://luxa-api.validatorsg.com"
+        },
         {
             "provider": "OneNov",
             "url": "https://luxa-api.onenov.xyz"
@@ -49,8 +61,12 @@
             "url": "https://api.nodesafe-app.xyz/luxa"
         },
         {
-            "provider": "LUXA Ecosystem",
-            "url": "https://api.luxaecosystem.xyz"
+            "provider": "AlxVoy ⚡ ANODE.TEAM",
+            "url": "https://luxa.api.m.anode.team"
+        },
+        {
+            "provider": "VickyPulsican",
+            "url": "https://luxa-api.vickypulsican.com"
         }
     ],
     "explorer": {
