@@ -11492,7 +11492,7 @@
         "description": "Hydro's liquid staked ATOM.",
         "decimals": 6,
         "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/cosmos/asset/hatom.png",
-        "coinGeckoId": "",
+        "coinGeckoId": "hydro-staked-atom",
         "ibc_info": {
             "path": "cosmos>osmosis",
             "client": {
