@@ -110,5 +110,143 @@
                 "denom": "uusdc"
             }
         }
+    },
+    {
+        "type": "ibc",
+        "denom": "ibc/3020922B7576FC75BBE057A0290A9AEEFF489BB1113E6E365CE472D4BFB7FFA3",
+        "name": "Injective",
+        "symbol": "INJ",
+        "description": "Injective native token bridged via IBC to LUXA Network.",
+        "decimals": 18,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/injective/asset/inj.png",
+        "coinGeckoId": "injective-protocol",
+        "ibc_info": {
+            "path": "injective>luxa",
+            "client": {
+                "channel": "channel-5",
+                "port": "transfer"
+            },
+            "counterparty": {
+                "channel": "channel-513",
+                "port": "transfer",
+                "chain": "injective",
+                "denom": "inj"
+            }
+        }
+    },
+    {
+        "type": "ibc",
+        "denom": "ibc/A008819FD2C6A1CE870981A6B196215E89B4D06F0812C88C6F7204D484B84CE7",
+        "name": "Akash",
+        "symbol": "AKT",
+        "description": "Akash Network native token bridged via IBC to LUXA Network.",
+        "decimals": 6,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/akash/asset/akt.png",
+        "coinGeckoId": "akash-network",
+        "ibc_info": {
+            "path": "akash>luxa",
+            "client": {
+                "channel": "channel-6",
+                "port": "transfer"
+            },
+            "counterparty": {
+                "channel": "channel-145",
+                "port": "transfer",
+                "chain": "akash",
+                "denom": "uakt"
+            }
+        }
+    },
+    {
+        "type": "ibc",
+        "denom": "ibc/252B193DFD761366C9C9C9D9ECDA0E65A407DD3CC2BA833217C200690E5BD177",
+        "name": "Neutron",
+        "symbol": "NTRN",
+        "description": "Neutron native token bridged via IBC to LUXA Network.",
+        "decimals": 6,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/neutron/asset/ntrn.png",
+        "coinGeckoId": "neutron-3",
+        "ibc_info": {
+            "path": "neutron>luxa",
+            "client": {
+                "channel": "channel-7",
+                "port": "transfer"
+            },
+            "counterparty": {
+                "channel": "channel-7526",
+                "port": "transfer",
+                "chain": "neutron",
+                "denom": "untrn"
+            }
+        }
+    },
+    {
+        "type": "ibc",
+        "denom": "ibc/BD5C7BA762E699BAEB79438D83623F7D0AE14D1763B3F9E4A4B516A9795EC1A1",
+        "name": "Kava",
+        "symbol": "KAVA",
+        "description": "Kava native token bridged via IBC to LUXA Network.",
+        "decimals": 6,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/kava/asset/kava.png",
+        "coinGeckoId": "kava",
+        "ibc_info": {
+            "path": "kava>luxa",
+            "client": {
+                "channel": "channel-8",
+                "port": "transfer"
+            },
+            "counterparty": {
+                "channel": "channel-164",
+                "port": "transfer",
+                "chain": "kava",
+                "denom": "ukava"
+            }
+        }
+    },
+    {
+        "type": "ibc",
+        "denom": "ibc/7EE222A28D2B7CC5296E88D48766D693CD7980268905CD687D560A2E4DF8BCBC",
+        "name": "GenesisL1",
+        "symbol": "L1",
+        "description": "GenesisL1 native token bridged via IBC to LUXA Network.",
+        "decimals": 18,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/genesisl1/asset/l1.png",
+        "coinGeckoId": "genesis-l1",
+        "ibc_info": {
+            "path": "genesisl1>luxa",
+            "client": {
+                "channel": "channel-9",
+                "port": "transfer"
+            },
+            "counterparty": {
+                "channel": "channel-2",
+                "port": "transfer",
+                "chain": "genesisl1",
+                "denom": "el1"
+            }
+        }
+    },
+    {
+        "type": "ibc",
+        "denom": "ibc/A358D7F19237777AF6D8AD0E0F53268F8B18AE8A53ED318095C14D6D7F3B2DB5",
+        "name": "Secret Network",
+        "symbol": "SCRT",
+        "description": "Secret Network native token bridged via IBC to LUXA Network.",
+        "decimals": 6,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/secret/asset/scrt.png",
+        "coinGeckoId": "secret",
+        "ibc_info": {
+            "path": "secret>luxa",
+            "client": {
+                "channel": "channel-10",
+                "port": "transfer"
+            },
+            "counterparty": {
+                "channel": "channel-256",
+                "port": "transfer",
+                "chain": "secret",
+                "denom": "uscrt"
+            }
+        }
     }
 ]
