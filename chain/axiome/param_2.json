@@ -1,5 +1,5 @@
 {
-    "chain_id_cosmos": "axiome-1",
+    "chain_id_cosmos": "axiome-3",
     "chain_name": "Axiome",
     "chain_image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/axiome/resource/chain_axiome.png",
     "staking_asset_denom": "uaxm",
@@ -26,7 +26,7 @@
     "cosmos_fee_info": {
         "base": "0",
         "rate": [
-            "1uaxm",
+            "1.5uaxm",
             "1.65uaxm",
             "7.4uaxm"
         ],
