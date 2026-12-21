@@ -1,0 +1,69 @@
+{
+    "chain_id_cosmos": "logchain-1",
+    "chain_id_evm": "0x12a71",
+    "chain_name": "LOG Chain",
+    "chain_image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/main/chain/logchain/resource/chain_logchain.png",
+    "staking_asset_denom": "alog",
+    "staking_asset_symbol": "LOG",
+    "staking_asset_image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/main/chain/logchain/asset/log.png",
+    "bech_account_prefix": "log",
+    "bech_validator_prefix": "logvaloper",
+    "origin_genesis_time": "2026-12-12T23:09:12Z",
+    "api_name": "logchain",
+    "is_support_mobile_wallet": false,
+    "is_support_extension_wallet": false,
+    "is_support_erc20": true,
+    "chain_type": [
+        "cosmos",
+        "evm"
+    ],
+    "account_type": [
+        {
+            "hd_path": "m/44'/60'/0'/0/X",
+            "pubkey_style": "keccak256",
+            "pubkey_type": "/cosmos.evm.crypto.v1.ethsecp256k1.PubKey"
+        }
+    ],
+    "cosmos_fee_info": {
+        "base": "1",
+        "rate": [
+            "1500000000alog",
+            "2500000000alog",
+            "5000000000alog"
+        ],
+        "is_simulable": true,
+        "simulated_gas_multiply": 1.2,
+        "init_gas_limit": 300000,
+        "fee_threshold": ""
+    },
+    "evm_fee_info": {
+        "is_eip1559": true,
+        "simulated_gas_multiply": 1.2
+    },
+    "grpc_endpoint": [],
+    "lcd_endpoint": [
+        {
+            "provider": "LOG Chain",
+            "url": "https://api.uselog.xyz"
+        }
+    ],
+    "evm_rpc_endpoint": [
+        {
+            "provider": "LOG Chain",
+            "url": "https://rpc.uselog.xyz"
+        }
+    ],
+    "explorer": {
+        "name": "LOG Scan",
+        "url": "https://scan.uselog.xyz",
+        "tx": "https://scan.uselog.xyz/tx/${hash}",
+        "account": "https://scan.uselog.xyz/address/${address}"
+    },
+    "about": {
+        "website": "https://uselog.xyz/",
+        "docs": "https://uselog.xyz/",
+        "github": "https://github.com/Muiz-Dev/log-chain",
+        "twitter": "https://x.com/glog_g",
+        "description": "LOG Chain is an EVM-compatible Cosmos SDK Layer 1 blockchain."
+    }
+}
