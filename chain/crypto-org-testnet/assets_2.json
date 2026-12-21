@@ -1,0 +1,12 @@
+[
+    {
+        "type": "native",
+        "denom": "basetcro",
+        "name" : "Cronos POS Testnet",
+        "symbol": "TCRO",
+        "description": "Cronos POS Testnet Staking Coin, referred to as Native TCRO.",
+        "decimals": 8,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/crypto-org-testnet/asset/cro.png",
+        "coinGeckoId": ""
+    }
+]
