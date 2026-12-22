@@ -142,5 +142,11 @@
         "tag" : "Community Pool Recipient",
         "description": "Chihuahua ecosystem fund address that received funds from the community pool by Prop 105",
         "type": "WARNING"
+    },
+    {
+        "cosmos_address": "chihuahua1wpmyqug7t8vczjtgtnx5kzy22lrm9nrxhwc9ww",
+        "tag" : "Exploiter",
+        "description": "Attacker address of the Chihuahua CosmWasm exploit (Dec 2026)",
+        "type": "DANGER"
     }
 ]

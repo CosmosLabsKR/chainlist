@@ -100,5 +100,11 @@
         "tag" : "Gate Exchange",
         "description": "Gate exchange",
         "type": "WELL_KNOWN"
+    },
+    {
+        "cosmos_address": "archway1wk5hk25zu5d5zlftlzzw8lgckhfyd9ph38m9el",
+        "tag" : "Exploiter",
+        "description": "Suspected attacker address of the Archway CosmWasm exploit that halted the chain (Dec 2026)",
+        "type": "DANGER"
     }
 ]

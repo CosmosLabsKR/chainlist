@@ -1,0 +1,176 @@
+[
+    {
+        "cosmos_address": "juno1fl48vsnmsdzcv85q5d2q4z5ajdha8yu3rf257t",
+        "tag" : "Bonded Tokens Pool",
+        "description": "Module account that holds tokens staked to active validators",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "juno1tygms3xhhs3yv487phx3dw4a95jn7t7lhfk9gl",
+        "tag" : "Not Bonded Tokens Pool",
+        "description": "Module account that holds unbonding tokens and tokens staked to inactive validators",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "juno1jv65s3grqf6v6jl3dp4t6c9t9rk99cd83d88wr",
+        "tag" : "Distribution",
+        "description": "Module account that holds the community pool and unclaimed staking rewards",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "juno17xpfvakm2amg962yls6f84z3kell8c5lxtqmvp",
+        "tag" : "Fee Collector",
+        "description": "Module account that collects block rewards and transaction fees",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "juno13pxn9n3qw79e03844rdadagmg0nshmwfgj08r9",
+        "tag" : "Feemarket Fee Collector",
+        "description": "Module account that collects transaction fees charged by the fee market module",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "juno10d07y265gmmuvt4z0w9aw880jnsr700jvss730",
+        "tag" : "Gov",
+        "description": "Module account that holds governance proposal deposits",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "juno1m3h30wlvsf8llruxtpukdvsy0km2kum87ryrqu",
+        "tag" : "Mint",
+        "description": "Module account that mints new JUNO as block rewards (inflation)",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "juno1yl6hdjhmkf37639730gffanpzndzdpmhcd4jsl",
+        "tag" : "Transfer",
+        "description": "IBC transfer module account that mints and burns IBC vouchers",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "juno1vlthgax23ca9syk7xgaz347xmf4nunef364vtv",
+        "tag" : "Interchain Accounts",
+        "description": "IBC Interchain Accounts module account",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "juno1xds4f0m87ajl3a6az6s2enhxrd0wta48x5l35r",
+        "tag" : "Wasm",
+        "description": "CosmWasm module account",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "juno19ejy8n9qsectrf4semdp9cpknflld0j6tj7k2a",
+        "tag" : "Token Factory",
+        "description": "Token Factory module account that mints and burns tokens created by users",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "juno1f7f2eapsz6w4s2fytlm34yu5w89ueaesg7x9v5",
+        "tag" : "Fee Pay",
+        "description": "Fee Pay module account that holds funds used to pay gas fees for registered contracts",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "juno1mj7t69y4r2adl3cnuq8y9uundkzawvx6avu7nj",
+        "tag" : "Juno Burn",
+        "description": "Module account that burns JUNO",
+        "type": "SYSTEM"
+    },
+    {
+        "cosmos_address": "juno190g5j8aszqhvtg7cprmev8xcxs6csra7xnk3n3",
+        "tag" : "Community Pool Recipient",
+        "description": "Osmosis pool incentives address that received funds from the community pool by Prop 1",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "juno10v7fzqglhknwjsku3duw65snwnvx9h23q9f8ex",
+        "tag" : "Community Pool Recipient",
+        "description": "Keplr integration address that received funds from the community pool by Prop 11",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "juno1ycwk46k70msqqt8f2l0qr5yfucdxd3v7d4mu6y",
+        "tag" : "Community Pool Recipient",
+        "description": "Interchain DEX liquidity address that received funds from the community pool by Prop 14",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "juno1lgnstas4ruflg0eta394y8epq67s4rzhg5anssz3rc5zwvjmmvcql6qps2",
+        "tag" : "Community Pool Recipient",
+        "description": "Terra developer fund address that received funds from the community pool by Prop 23",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "juno13v4c2sjnr4h572zuveuqqhqlu8f52htde676mh",
+        "tag" : "Community Pool Recipient",
+        "description": "Cosmoverse 2022 sponsorship address that received funds from the community pool by Prop 26",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "juno1t77h5j4e9rqdpqxtm3ykhrly6td5yp7j9mpn703eyy666kfwf7nquhkmta",
+        "tag" : "Community Pool Recipient",
+        "description": "Komple Framework address that received funds from the community pool by Prop 39",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "juno1j3n9ud04vuw0gw52628m0cmhpc0nnmk50yuxq6",
+        "tag" : "Community Pool Recipient",
+        "description": "Hack Juno Turkey address that received funds from the community pool by Prop 87",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "juno1nmua4tj8kxvfmzexx8vuggv2zzq24hf8t7grvjjvc2xjll3vjwyqf4eshn",
+        "tag" : "Community Pool Recipient",
+        "description": "WYND DEX protocol owned liquidity address that received funds from the community pool by Prop 141, 277",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "juno1xz54y0ktew0dcm00f9vjw0p7x29pa4j5p9rwq6zerkytugzg27qs4shxnt",
+        "tag" : "Community Pool Recipient",
+        "description": "DAO DAO token swap address that received funds from the community pool by Prop 285",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "juno15zw5zt2pepx8n8675dz3k3yscdu94d24yhqqz00uzyx7ydf2vfmswz6nzw",
+        "tag" : "Community Pool Recipient",
+        "description": "Juno Communications SubDAO address that received funds from the community pool by Prop 289, 290, 291 and 4 more",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "juno15y8mzyzyksw2wzfcv5d67j5pzxzwj0n00agt5kk08mqwykqamheqgvsd9l",
+        "tag" : "Community Pool Recipient",
+        "description": "stJUNO/JUNO Osmosis pool liquidity address that received funds from the community pool by Prop 294, 313",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "juno1gufmujh3nlsst2zyxcv803nned9d4u90089grj",
+        "tag" : "Community Pool Recipient",
+        "description": "Juno core team address that received funds from the community pool by Prop 361",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "juno1nmezpepv3lx45mndyctz2lzqxa6d9xzd2xumkxf7a6r4nxt0y95qypm6c0",
+        "tag" : "Community Pool Recipient",
+        "description": "Delegation program address that received funds from the community pool by Prop 363",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "juno10vv93sdlhec94us5pndd8c45vcccxhp69art8x",
+        "tag" : "Community Pool Recipient",
+        "description": "stJUNO LP recovery address that received funds from the community pool by Prop 371",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "juno14juhdqftm8zd9n9pv4shjf92jzrm8ey4422jky",
+        "tag" : "Community Pool Recipient",
+        "description": "Community pool asset migration address that received funds from the community pool by Prop 382, 383",
+        "type": "WARNING"
+    },
+    {
+        "cosmos_address": "juno1ehkynqdj9l0nrjmuem6rtwsluqned6g0ywzk6y",
+        "tag" : "Exploiter",
+        "description": "Attacker address of the Juno CosmWasm exploit that halted the chain (Dec 2026)",
+        "type": "DANGER"
+    }
+]

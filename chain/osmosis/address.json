@@ -508,5 +508,17 @@
         "tag" : "Exploiter",
         "description": "Attacker-linked address that received funds forwarded from the Secret Network Axelar bridge exploit (Jun 2026)",
         "type": "DANGER"
+    },
+    {
+        "cosmos_address": "osmo1urzf5snl0s97zn8zyjy529a4exulceqdglfvem",
+        "tag" : "Exploiter",
+        "description": "Attacker-linked address that received funds after the Chihuahua CosmWasm exploit (Dec 2026)",
+        "type": "DANGER"
+    },
+    {
+        "cosmos_address": "osmo1fmtfwkfc6gu7ypla3fcyv4hcxyczztcvcmw9lu",
+        "tag" : "Exploiter",
+        "description": "Attacker-linked address that received funds after the Chihuahua CosmWasm exploit (Dec 2026)",
+        "type": "DANGER"
     }
 ]
