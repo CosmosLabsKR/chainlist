@@ -1,18 +1,74 @@
 {
-    "chain_id_cosmos": "morocco-1",
-    "chain_name": "Terp-Network",
-    "chain_image":
-        "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/terp/resource/chain_terp.png",
-    "staking_asset_denom": "uterp",
-    "staking_asset_symbol": "TERP",
-    "lcd_endpoint": [
-        {
-            "provider": "🔥STAVR🔥",
-            "url": "https://terp.api.m.stavr.tech/"
-        },
-        {
-            "provider": "itrocket.net",
-            "url": "https://terp-mainnet-api.itrocket.net:443/"
-        }
-    ]
+  "chain_id_cosmos": "morocco-1",
+  "chain_name": "Terp-Network",
+  "chain_image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/terp/resource/chain_terp.png",
+  "staking_asset_denom": "uterp",
+  "staking_asset_symbol": "TERP",
+  "staking_asset_image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/terp/asset/terp.png",
+  "gas_asset_denom": "uthiol",
+  "gas_asset_symbol": "THIOL",
+  "gas_asset_image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/terp/asset/thiol.png",
+  "bech_account_prefix": "terp",
+  "bech_validator_prefix": "terpvaloper",
+  "origin_genesis_time": "2022-04-10T12:00:00Z",
+  "api_name": "terp",
+  "is_support_mintscan": false,
+  "is_support_mobile_wallet": false,
+  "is_support_extension_wallet": false,
+  "is_support_moblie_dapp": false,
+  "chain_type": [
+    "cosmos"
+],
+  "account_type": [
+    {
+      "hd_path": "m/44'/118'/0'/0/X",
+      "pubkey_style": "secp256k1",
+      "pubkey_type": "/cosmos.crypto.secp256k1.PubKey"
+    }
+  ],
+  "cosmos_fee_info": {
+    "base": "0",
+    "rate": [
+        "0.05uthiol", 
+        "0.075uthiol", 
+        "0.1uthiol"
+    ],
+    "is_simulable": true,
+    "simulated_gas_multiply": 1.2,
+    "init_gas_limit": 300000,
+    "fee_threshold": ""
+  },
+  "grpc_endpoint": [
+    {
+      "provider": "TerpNet Foundation",
+      "url": "grpc.terp.network:443"
+    }
+  ],
+  "lcd_endpoint": [
+    {
+      "provider": "TerpNet Foundation",
+      "url": "https://api.terp.network/"
+    }
+  ],
+  "explorer": {
+    "name": "STAVR",
+    "url": "https://explorer.stavr.tech/Terp-Mainnet",
+    "account": "https://explorer.stavr.tech/Terp-Mainnet/account/${address}",
+    "tx": "https://explorer.stavr.tech/Terp-Mainnet/tx/${hash}",
+    "proposal": "https://explorer.stavr.tech/Terp-Mainnet/gov/${id}"
+  },
+  "about": {
+    "website": "https://terp.network/",
+    "docs": "https://docs.terp.network/",
+    "github": "https://github.com/terpnetwork",
+    "blog": "",
+    "medium": "",
+    "twitter": "https://x.com/terpnetofficial",
+    "coingecko": ""
+  },
+  "description": {
+    "ko": "Terp Network는 CosmWasm 스마트 컨트랙트를 지원하는 Cosmos SDK 기반의 오픈 L1 블록체인입니다. 스테이킹과 거버넌스에는 TERP를, 가스비에는 THIOL을 사용하는 이중 토큰 구조입니다.",
+    "en": "Terp Network is an open Cosmos SDK-based L1 blockchain with CosmWasm smart contracts. It uses a dual-token model: TERP for staking and governance, and THIOL for gas fees.",
+    "ja": "Terp Networkは、CosmWasmスマートコントラクトに対応したCosmos SDKベースのオープンなL1ブロックチェーンです。ステーキングとガバナンスにはTERP、ガス代にはTHIOLを使用するデュアルトークン構造です。"
+  }
 }

@@ -1,0 +1,20 @@
+[
+    {
+        "type": "native",
+        "denom": "uterp",
+        "name" : "Terp Network",
+        "symbol": "TERP",
+        "description": "Terp Network Chain Staking Coin",
+        "decimals": 6,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/terp/asset/terp.png"
+    },
+    {
+        "type": "native",
+        "denom": "uthiol",
+        "name" : "Thiol",
+        "symbol": "THIOL",
+        "description": "Terp Network Gas Coin",
+        "decimals": 6,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/terp/asset/thiol.png"
+    }
+]
