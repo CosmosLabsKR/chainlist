@@ -1899,5 +1899,55 @@
         "decimals": 6,
         "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/cosmos/asset/liatom.png",
         "coinGeckoId": ""
+    },
+    {
+        "type": "native",
+        "denom": "factory/cosmos1mkultracv97ee93jcg7xn22xxg6nxm3l4k40g3ukrnqurm753n8s4z5j4n/cratom",
+        "name": "Cosmos Rescue ATOM",
+        "symbol": "crATOM",
+        "description": "Liquid staked ATOM by Cosmos Rescue.",
+        "decimals": 6,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/cosmos/asset/cratom.png",
+        "coinGeckoId": ""
+    },
+    {
+        "type": "native",
+        "denom": "factory/cosmos1mkultracv97ee93jcg7xn22xxg6nxm3l4k40g3ukrnqurm753n8s4z5j4n/hsatom",
+        "name": "High Stakes ATOM",
+        "symbol": "hsATOM",
+        "description": "Liquid staked ATOM by High Stakes.",
+        "decimals": 6,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/cosmos/asset/hsatom.png",
+        "coinGeckoId": ""
+    },
+    {
+        "type": "native",
+        "denom": "factory/cosmos1mkultracv97ee93jcg7xn22xxg6nxm3l4k40g3ukrnqurm753n8s4z5j4n/ibsatom",
+        "name": "Inter Blockchain Services ATOM",
+        "symbol": "ibsATOM",
+        "description": "Liquid staked ATOM by Inter Blockchain Services.",
+        "decimals": 6,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/cosmos/asset/ibsatom.png",
+        "coinGeckoId": ""
+    },
+    {
+        "type": "native",
+        "denom": "factory/cosmos1mkultracv97ee93jcg7xn22xxg6nxm3l4k40g3ukrnqurm753n8s4z5j4n/ggatom",
+        "name": "Governed by Guinch ATOM",
+        "symbol": "ggATOM",
+        "description": "Liquid staked ATOM governed by Guinch.",
+        "decimals": 6,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/cosmos/asset/ggatom.png",
+        "coinGeckoId": ""
+    },
+    {
+        "type": "native",
+        "denom": "factory/cosmos1mkultracv97ee93jcg7xn22xxg6nxm3l4k40g3ukrnqurm753n8s4z5j4n/atomh3",
+        "name": "Tritium",
+        "symbol": "ATOMH3",
+        "description": "Liquid staked ATOM by The Cosmonauts Corner.",
+        "decimals": 6,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/master/chain/cosmos/asset/atomh3.png",
+        "coinGeckoId": ""
     }
 ]
