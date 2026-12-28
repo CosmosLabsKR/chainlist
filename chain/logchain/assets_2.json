@@ -1,0 +1,36 @@
+[
+    {
+        "type": "native",
+        "denom": "alog",
+        "name": "LOG",
+        "symbol": "LOG",
+        "description": "LOG Chain native staking and gas currency",
+        "decimals": 18,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/main/chain/logchain/asset/log.png",
+        "coinGeckoId": "",
+        "color": "#18b9c5"
+    },
+    {
+        "type": "ibc",
+        "denom": "ibc/14769705A983F0CFD52C8574DC283FAA69626BD371C18CCD0F60F1714B1790B8",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "description": "IBC USDC bridged from Injective",
+        "decimals": 6,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/main/chain/logchain/asset/usdc.png",
+        "coinGeckoId": "usd-coin",
+        "ibc_info": {
+            "path": "injective>logchain",
+            "client": {
+                "channel": "channel-0",
+                "port": "transfer"
+            },
+            "counterparty": {
+                "channel": "channel-515",
+                "port": "transfer",
+                "chain": "injective",
+                "denom": "erc20:0xa00C59fF5a080D2b954d0c75e46E22a0c371235a"
+            }
+        }
+    }
+]
