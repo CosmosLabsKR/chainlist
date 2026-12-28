@@ -25,9 +25,9 @@
     "cosmos_fee_info" : {
         "base" : "1",
         "rate" : [
-            "0.001uxion,0.005ibc/F082B65C88E4B6D5EF1DB243CDA1D331D002759E938A0F5CD3FFDC5D53B3E349",
-            "0.025uxion,0.125ibc/F082B65C88E4B6D5EF1DB243CDA1D331D002759E938A0F5CD3FFDC5D53B3E349",
-            "0.04uxion,0.2ibc/F082B65C88E4B6D5EF1DB243CDA1D331D002759E938A0F5CD3FFDC5D53B3E349"
+            "0.001uxion,0.005factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd",
+            "0.025uxion,0.125factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd",
+            "0.04uxion,0.2factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd"
         ],
         "is_simulable" : true,
         "simulated_gas_multiply" : 1.3,
@@ -39,7 +39,7 @@
     "lcd_endpoint" : [
         {
             "provider": "Polkachu",
-            "url": "https://xion-api.polkachu.com/"
+            "url": "https://verona-api.polkachu.com/"
         },
         {
             "provider": "🔥BurntLabs🔥",
@@ -54,10 +54,10 @@
         "proposal": "https://www.mintscan.io/verona/proposals/${id}"
     },
     "about" : {
-        "website" : "https://xion.burnt.com/",
-        "docs": "https://docs.burnt.com/xion",
+        "website" : "https://verona.dev",
+        "docs": "https://docs.verona.dev",
         "github" : "https://github.com/burnt-labs",
-        "blog" : "https://xion.burnt.com/blog",
+        "blog" : "https://verona.dev/blog",
         "twitter" : "https://twitter.com/burnt_xion",
         "telegram" : "https://t.me/xion_announcements",
         "discord" : "https://discord.com/invite/burnt",
