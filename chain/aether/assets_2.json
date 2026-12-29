@@ -1,0 +1,13 @@
+[
+    {
+        "type": "native",
+        "denom": "uaeth",
+        "name": "Aether",
+        "symbol": "AETH",
+        "description": "The native token of Aether, paid to proof-of-work miners and used for fees.",
+        "decimals": 6,
+        "image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/main/chain/aether/asset/aeth.png",
+        "coinGeckoId": "",
+        "color": "#101010"
+    }
+]

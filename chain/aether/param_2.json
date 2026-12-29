@@ -1,0 +1,61 @@
+{
+    "chain_id_cosmos": "aether-1",
+    "chain_name": "Aether",
+    "chain_image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/main/chain/aether/resource/chain_aether.png",
+    "staking_asset_denom": "uaeth",
+    "staking_asset_symbol": "AETH",
+    "staking_asset_image": "https://raw.githubusercontent.com/CosmosLabsKR/chainlist/main/chain/aether/asset/aeth.png",
+    "bech_account_prefix": "aether",
+    "bech_validator_prefix": "aethervaloper",
+    "origin_genesis_time": "2026-12-05T06:00:00Z",
+    "api_name": "aether",
+    "is_support_mintscan": true,
+    "is_support_mobile_wallet": false,
+    "is_support_extension_wallet": false,
+    "chain_type": [
+        "cosmos"
+    ],
+    "account_type": [
+        {
+            "pubkey_style": "mldsa44",
+            "pubkey_type": "/aether.crypto.v1.PubKey"
+        }
+    ],
+    "cosmos_fee_info": {
+        "base": "0",
+        "rate": [
+            "0.0001uaeth",
+            "0.0002uaeth",
+            "0.0005uaeth"
+        ],
+        "is_simulable": true,
+        "simulated_gas_multiply": 1.4,
+        "init_gas_limit": 300000,
+        "fee_threshold": ""
+    },
+    "grpc_endpoint": [
+        {
+            "provider": "Aether",
+            "url": "grpc.aethchain.org:443"
+        }
+    ],
+    "lcd_endpoint": [
+        {
+            "provider": "Aether",
+            "url": "https://rest.aethchain.org"
+        }
+    ],
+    "explorer": {
+        "name": "Aether Explorer",
+        "url": "https://explorer.aethchain.org",
+        "tx": "https://explorer.aethchain.org/tx/${hash}",
+        "account": "https://explorer.aethchain.org/address/${address}"
+    },
+    "about": {
+        "website": "https://explorer.aethchain.org",
+        "docs": "https://github.com/whoyoujoshin/aether#readme",
+        "github": "https://github.com/whoyoujoshin/aether",
+        "twitter": "https://x.com/BuildAether",
+        "description": "Aether (aether-1) is a staking-free proof-of-work Cosmos SDK chain. Accounts sign with ML-DSA-44, which Cosmostation wallets do not sign."
+    }
+}
